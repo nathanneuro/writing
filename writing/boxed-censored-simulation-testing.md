@@ -8,7 +8,8 @@ permalink: /writing/boxed-censored-simulation-testing/
 
 Author: Nathan Helm-Burger  
 Date: 2026-11-16  
-Original: <https://www.lesswrong.com/posts/pFzpRePDkbhEj9d5G/an-attempt-to-steelman-openai-s-alignment-plan>
+Original: <https://www.nathanhelmburger.fyi/writing/boxed-censored-simulation-testing>  
+Tags: AI safety, alignment
 
 [All writing](../../)
 

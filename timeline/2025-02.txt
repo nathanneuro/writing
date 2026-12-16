@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -357,7 +357,7 @@ Topics: ai safety, dangerous capabilities, jailbreaking, uplift, twitter, info h
 
 ---
 
-## 2025-02-10 — Teortaxes, DeepSeek-affiliated commentator (@teortaxesTex)
+## 2025-02-10 — Teortaxes (@teortaxesTex)
 
 Profile: https://x.com/teortaxesTex
 Context: quoting @StarBoySAR (StarBoySAR)

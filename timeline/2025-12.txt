@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -2286,22 +2286,6 @@ Topics: twitter, humor, software engineering, llm workflow, coding agents, conte
 
 ---
 
-## 2025-12-19 — Saved image — no attribution recorded
-
-Source: 
-
-(1) Organism consciousness -- Capacity for thought, sensation, feeling, etc. (whether or not that capacity is ever exercised).
-(2) Control consciousness -- Awake, has occurrent mental states, in control of its actions in a way that is consonant with those mental states.
-(3) Consciousness of -- Conscious (or aware) of this or that. Object may be external, abstract, physical, internal, somatic, mental, or whatever. Cf. consciousness that...
-(4) State/event consciousness -- A state of a subject, or an event occurring within the subject, is conscious, as opposed to unconscious or subconscious, if the subject is aware of being in the state or hosting the event. Three subcases of un- or subconsciousness in sense (4): simple distraction or other inattention; inaccessibility of processing, as in language understanding or pattern recognition; repression or some other Freudian mechanism.
-(5) Reportability -- One is conscious of all and only those items on which one can readily issue a verbal report.
-(6) Introspective consciousness -- This is "perception" by Lockean "inner sense," i.e., by focusing one's attention on the internal character of one's experience itself.
-(7) Subjective consciousness -- Having a "point of view." A subject's consciousness in this sense is "what it's like" for the subject to be in whatever mental states it is in. What can be described, if at all, only in the first person.
-(8) Self-consciousness -- Having a sense of oneself as an individual separate from other individuals and the rest of one's surroundings. Consciousness of one's self.
-(from Lycan "Consciousness and Experience," p. 2)
-
----
-
 ## 2025-12-19 — Rob Wiblin (@robertwiblin)
 
 Profile: https://x.com/robertwiblin
@@ -2396,6 +2380,22 @@ Most discourse treats AI as binary: either we control it (alignment), or it cont
 > Most discourse treats AI as binary: either we control it (alignment), or it controls us (x-risk). But there's a third relationship that
 > 
 > [image] [image]
+
+---
+
+## 2025-12-19 — Saved image — no attribution recorded
+
+Source: 
+
+(1) Organism consciousness -- Capacity for thought, sensation, feeling, etc. (whether or not that capacity is ever exercised).
+(2) Control consciousness -- Awake, has occurrent mental states, in control of its actions in a way that is consonant with those mental states.
+(3) Consciousness of -- Conscious (or aware) of this or that. Object may be external, abstract, physical, internal, somatic, mental, or whatever. Cf. consciousness that...
+(4) State/event consciousness -- A state of a subject, or an event occurring within the subject, is conscious, as opposed to unconscious or subconscious, if the subject is aware of being in the state or hosting the event. Three subcases of un- or subconsciousness in sense (4): simple distraction or other inattention; inaccessibility of processing, as in language understanding or pattern recognition; repression or some other Freudian mechanism.
+(5) Reportability -- One is conscious of all and only those items on which one can readily issue a verbal report.
+(6) Introspective consciousness -- This is "perception" by Lockean "inner sense," i.e., by focusing one's attention on the internal character of one's experience itself.
+(7) Subjective consciousness -- Having a "point of view." A subject's consciousness in this sense is "what it's like" for the subject to be in whatever mental states it is in. What can be described, if at all, only in the first person.
+(8) Self-consciousness -- Having a sense of oneself as an individual separate from other individuals and the rest of one's surroundings. Consciousness of one's self.
+(from Lycan "Consciousness and Experience," p. 2)
 
 ---
 

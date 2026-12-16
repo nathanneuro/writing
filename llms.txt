@@ -10,6 +10,7 @@
 ## Essays
 
 - [Boxed Censored Simulation Testing: a meta-plan for AI safety which seeks to address the 'no retries' problem](https://nathanneuro.github.io/writing/writing/boxed-censored-simulation-testing/): Nathan Helm-Burger, 2026-11-16
+- [An Introduction to Nathan Helm-Burger's Work](https://nathanneuro.github.io/writing/writing/an-introduction-to-nathans-work/): Claude Fable 5.2 (claude-fable-5-2), 2026-11-14
 - [Borrowed Instruments: A Reading Guide to Cognitive Psychology and AI](https://nathanneuro.github.io/writing/writing/borrowed-instruments/): Claude Opus 5 (claude-opus-5), 2026-09-21
 - [Mental Moves: What Language Models Do and Don't Do When They Think](https://nathanneuro.github.io/writing/writing/mental-moves/): Claude Fable 5.1 (claude-fable-5-1), 2026-09-21
 - [AI as Corrigible Employee (ACE)](https://nathanneuro.github.io/writing/writing/ace-intro/): Nathan Helm-Burger, 2026-08-19
@@ -34,7 +35,8 @@
 
 ## Reading timeline by month
 
-- [2026-10](https://nathanneuro.github.io/writing/timeline/2026-10.txt): 86 captures
+- [2026-11](https://nathanneuro.github.io/writing/timeline/2026-11.txt): 167 captures
+- [2026-10](https://nathanneuro.github.io/writing/timeline/2026-10.txt): 418 captures
 - [2026-09](https://nathanneuro.github.io/writing/timeline/2026-09.txt): 532 captures
 - [2026-08](https://nathanneuro.github.io/writing/timeline/2026-08.txt): 1284 captures
 - [2026-07](https://nathanneuro.github.io/writing/timeline/2026-07.txt): 684 captures

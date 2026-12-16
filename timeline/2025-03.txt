@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -836,7 +836,7 @@ Topics: twitter, humor, claude, capacity-constraints, meme
 
 ---
 
-## 2025-03-24 — Kat • the Poet Engineer (@poetengineer__)
+## 2025-03-24 — handle truncated; display name Kat the Poet En... (@poetengineer__)
 
 Profile: https://x.com/poetengineer__
 

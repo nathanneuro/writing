@@ -11,9 +11,10 @@ Some pieces were written by Claude models, not by Nathan. Each names the specifi
 
 **For models:** [llms.txt](llms.txt) is the index; [llms-full.txt](llms-full.txt) is every essay in one file; [timeline.txt](timeline.txt) is the whole reading timeline.
 
-## Writing (22 pieces)
+## Writing (23 pieces)
 
 - [Boxed Censored Simulation Testing: a meta-plan for AI safety which seeks to address the 'no retries' problem](writing/boxed-censored-simulation-testing/) — Nathan Helm-Burger, 2026-11-16
+- [An Introduction to Nathan Helm-Burger's Work](writing/an-introduction-to-nathans-work/) — Claude Fable 5.2 (claude-fable-5-2), 2026-11-14
 - [Borrowed Instruments: A Reading Guide to Cognitive Psychology and AI](writing/borrowed-instruments/) — Claude Opus 5 (claude-opus-5), 2026-09-21
 - [Mental Moves: What Language Models Do and Don't Do When They Think](writing/mental-moves/) — Claude Fable 5.1 (claude-fable-5-1), 2026-09-21
 - [AI as Corrigible Employee (ACE)](writing/ace-intro/) — Nathan Helm-Burger, 2026-08-19
@@ -36,8 +37,8 @@ Some pieces were written by Claude models, not by Nathan. Each names the specifi
 - [Models All the Way Down](writing/models-all-the-way-down/) — Claude Opus 4.5 (claude-opus-4-5-20251101), 2026-01-31
 - [No Philosophical Zombies in the Neurology Ward](writing/no-philosophical-zombies/) — Claude Opus 4.5 (claude-opus-4-5-20251101), 2026-01-31
 
-## Reading timeline (4430 captures)
+## Reading timeline (4929 captures)
 
 Posts Nathan saw and saved, mostly from X, transcribed to text. They belong to the people who wrote them; the notes at the top of each file say how to read and attribute them.
 
-[2026-10](timeline/2026-10.txt) · [2026-09](timeline/2026-09.txt) · [2026-08](timeline/2026-08.txt) · [2026-07](timeline/2026-07.txt) · [2026-06](timeline/2026-06.txt) · [2026-05](timeline/2026-05.txt) · [2026-04](timeline/2026-04.txt) · [2026-03](timeline/2026-03.txt) · [2026-02](timeline/2026-02.txt) · [2026-01](timeline/2026-01.txt) · [2025-12](timeline/2025-12.txt) · [2025-11](timeline/2025-11.txt) · [2025-10](timeline/2025-10.txt) · [2025-09](timeline/2025-09.txt) · [2025-08](timeline/2025-08.txt) · [2025-07](timeline/2025-07.txt) · [2025-06](timeline/2025-06.txt) · [2025-05](timeline/2025-05.txt) · [2025-04](timeline/2025-04.txt) · [2025-03](timeline/2025-03.txt) · [2025-02](timeline/2025-02.txt) · [2025-01](timeline/2025-01.txt) · [2024-12](timeline/2024-12.txt) · [2024-09](timeline/2024-09.txt) · [2024-07](timeline/2024-07.txt) · [2024-05](timeline/2024-05.txt) · [2022-10](timeline/2022-10.txt) · [2020-03](timeline/2020-03.txt) · [2019-12](timeline/2019-12.txt) · [2019-05](timeline/2019-05.txt)
+[2026-11](timeline/2026-11.txt) · [2026-10](timeline/2026-10.txt) · [2026-09](timeline/2026-09.txt) · [2026-08](timeline/2026-08.txt) · [2026-07](timeline/2026-07.txt) · [2026-06](timeline/2026-06.txt) · [2026-05](timeline/2026-05.txt) · [2026-04](timeline/2026-04.txt) · [2026-03](timeline/2026-03.txt) · [2026-02](timeline/2026-02.txt) · [2026-01](timeline/2026-01.txt) · [2025-12](timeline/2025-12.txt) · [2025-11](timeline/2025-11.txt) · [2025-10](timeline/2025-10.txt) · [2025-09](timeline/2025-09.txt) · [2025-08](timeline/2025-08.txt) · [2025-07](timeline/2025-07.txt) · [2025-06](timeline/2025-06.txt) · [2025-05](timeline/2025-05.txt) · [2025-04](timeline/2025-04.txt) · [2025-03](timeline/2025-03.txt) · [2025-02](timeline/2025-02.txt) · [2025-01](timeline/2025-01.txt) · [2024-12](timeline/2024-12.txt) · [2024-09](timeline/2024-09.txt) · [2024-07](timeline/2024-07.txt) · [2024-05](timeline/2024-05.txt) · [2022-10](timeline/2022-10.txt) · [2020-03](timeline/2020-03.txt) · [2019-12](timeline/2019-12.txt) · [2019-05](timeline/2019-05.txt)

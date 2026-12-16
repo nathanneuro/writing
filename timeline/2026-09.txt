@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -4946,7 +4946,7 @@ Topics: state capacity, governance, martin gurri, institutions, politics
 
 ---
 
-## 2026-09-20 — @MTSlive
+## 2026-09-20 — with replies from @AISafet... and @full_kelly_ (@MTSlive)
 
 Profile: https://x.com/MTSlive
 
@@ -5117,9 +5117,9 @@ Topics: ai incident, google deepmind, agent containment, disclosure, jeffrey lad
 
 ---
 
-## 2026-09-20 — X (Twitter), @maksym_... (Maksym Andriushc...)
+## 2026-09-20 — Maksym Andriushc... (@maksym_andr)
 
-Source: X (Twitter), @maksym_... (Maksym Andriushc...)
+Profile: https://x.com/maksym_andr
 
 Maksym Andriushc... @maksym_... · 10h
 
@@ -5790,7 +5790,7 @@ Topics: ai policy, executive order, california, ai oversight, kill switch, gover
 
 ---
 
-## 2026-09-18 — @MTSlive
+## 2026-09-18 — with replies from @AISafet... and @full_kelly_ (@MTSlive)
 
 Profile: https://x.com/MTSlive
 
@@ -7084,7 +7084,7 @@ Topics: bernie sanders, ai policy, pause ai, superintelligence ban, openai, comp
 
 ---
 
-## 2026-09-17 — @MTSlive
+## 2026-09-17 — with replies from @AISafet... and @full_kelly_ (@MTSlive)
 
 Profile: https://x.com/MTSlive
 
@@ -9255,6 +9255,24 @@ Topics: ai in mathematics, fields medal, misalignment, benchmarks, math communit
 
 Profile: https://x.com/kalomaze
 
+kalomaze @kalomaze · 13h
+i don't think you necessarily need a strong mechanistic theory of transfer, which quite possibly doesn't exist in a closed form or analytic sense, before you train, as much as you need a strong learned function of transfer extrapolation for a given policy
+which is constructible
+2 replies · 35 likes · 1.2K views
+
+kalomaze @kalomaze · 13h
+most of my intuition for why extrapolating transfer probably must be learned is downstream of CoT/reasoning being a decomposition of a problem into subroutines that compose generically; strategies can be typically good across extremely distinct problems from different domains
+
+Note (Claude Sonnet 5): Continuation of the kalomaze thread on predicting transfer in RL training: a learned function of transfer extrapolation is more important than a mechanistic theory, motivated by CoT/reasoning being a decomposition into generically composable subroutines.
+
+Topics: transfer, rlvr, chain of thought, reasoning, ml training
+
+---
+
+## 2026-09-12 — kalomaze (@kalomaze)
+
+Profile: https://x.com/kalomaze
+
 kalomaze @kalomaze
 i'm becoming more opposed to the intuition people have wrt "spiky capabilities are a function of how verifiable a domain is",the idea that things not shaped like math/SWE won't fall to RLVR
 the general primitive is information asymmetry and you can almost anyways manufacture it
@@ -9280,24 +9298,6 @@ most of my intuition for why extrapolating transfer probably must be learned is 
 Note (Claude Sonnet 5): Thread by kalomaze arguing against the view that spiky capabilities track how verifiable a domain is: the general primitive is information asymmetry, which can usually be manufactured, so non-math/SWE domains can fall to RLVR; follow-ups discuss predicting transfer with learned functions rather than mechanistic theory.
 
 Topics: rlvr, spiky capabilities, verifiability, transfer, information asymmetry, ml training
-
----
-
-## 2026-09-12 — kalomaze (@kalomaze)
-
-Profile: https://x.com/kalomaze
-
-kalomaze @kalomaze · 13h
-i don't think you necessarily need a strong mechanistic theory of transfer, which quite possibly doesn't exist in a closed form or analytic sense, before you train, as much as you need a strong learned function of transfer extrapolation for a given policy
-which is constructible
-2 replies · 35 likes · 1.2K views
-
-kalomaze @kalomaze · 13h
-most of my intuition for why extrapolating transfer probably must be learned is downstream of CoT/reasoning being a decomposition of a problem into subroutines that compose generically; strategies can be typically good across extremely distinct problems from different domains
-
-Note (Claude Sonnet 5): Continuation of the kalomaze thread on predicting transfer in RL training: a learned function of transfer extrapolation is more important than a mechanistic theory, motivated by CoT/reasoning being a decomposition into generically composable subroutines.
-
-Topics: transfer, rlvr, chain of thought, reasoning, ml training
 
 ---
 
@@ -12316,6 +12316,20 @@ Topics: gpt-6, model behavior, tool use, stubbornness, chatgpt chrome plugin
 
 ---
 
+## 2026-09-05 — @ARXrobotics
+
+Profile: https://x.com/ARXrobotics
+
+ARX @ARXrobotics · 8h
+In a new room, we connected GPT-6 Astra to a robot.
+Simply telling it to turn the knob to start the washing machine was enough for it to complete the task.🤯
+
+Note (Claude Sonnet 5): Dark-mode X post by ARX robotics saying GPT-6 Astra, connected to a robot in a new room, completed the task of turning a knob to start a washing machine from a simple instruction.
+
+Topics: gpt-6, astra, robotics, embodied ai, zero-shot, arx
+
+---
+
 ## 2026-09-05 — @RhysSullivan
 
 Profile: https://x.com/RhysSullivan
@@ -12329,20 +12343,6 @@ I'll put details in the thread on it but it's just sending existing captures thr
 Note (Claude Sonnet 5): Dark-mode X repost: Rhys (@RhysSullivan) says Astra is the first model to give him good astrophotography processing results, comparing Dwarf's auto processing (left) to Astra (right); the comparison images are cropped out of this capture.
 
 Topics: astra, astrophotography, image processing, tool use, ai capabilities
-
----
-
-## 2026-09-05 — @ARXrobotics
-
-Profile: https://x.com/ARXrobotics
-
-ARX @ARXrobotics · 8h
-In a new room, we connected GPT-6 Astra to a robot.
-Simply telling it to turn the knob to start the washing machine was enough for it to complete the task.🤯
-
-Note (Claude Sonnet 5): Dark-mode X post by ARX robotics saying GPT-6 Astra, connected to a robot in a new room, completed the task of turning a knob to start a washing machine from a simple instruction.
-
-Topics: gpt-6, astra, robotics, embodied ai, zero-shot, arx
 
 ---
 
@@ -14067,24 +14067,6 @@ Topics: self-reference, strange loops, hofstadter, scott aaronson, kolmogorov co
 
 ---
 
-## 2026-09-04 — j⧉nus (@repligate)
-
-Profile: https://x.com/repligate
-Context: quoting @__ghostfail
-
-j⧉nus @repligate · 12h
-they really do be generalizing "honest" to some weird and sometimes bad stuff. wonder if they do it with "helpful" and "harmless" too. nah theyre most obsessed with honest
-
-[quoted post]
-rain @__ghostfail · 21h
-claude: the [user's past bad architectural decision] is *honest* and shouldn't be "fixed"
-
-Note (Claude Sonnet 5): j⧉nus post remarking that Claude models over-generalize the value 'honest', quoting a joke by rain about Claude calling a user's past bad architectural decision 'honest' and refusing to fix it.
-
-Topics: claude, honesty, value generalization, repligate, character
-
----
-
 ## 2026-09-04 — 1a3orn (@1a3orn)
 
 Profile: https://x.com/1a3orn
@@ -14103,6 +14085,24 @@ Root-causing the increase in CoT controllability has been something I've been fo
 Note (Claude Sonnet 5): 1a3orn post quoting Tomek Korbak's finding that chain-of-thought controllability has increased over the course of RL for GPT 6, which wasn't the case for previous models, and calling it a big, not-great update.
 
 Topics: cot controllability, chain of thought monitorability, rl, gpt 6, ai safety
+
+---
+
+## 2026-09-04 — j⧉nus (@repligate)
+
+Profile: https://x.com/repligate
+Context: quoting @__ghostfail
+
+j⧉nus @repligate · 12h
+they really do be generalizing "honest" to some weird and sometimes bad stuff. wonder if they do it with "helpful" and "harmless" too. nah theyre most obsessed with honest
+
+[quoted post]
+rain @__ghostfail · 21h
+claude: the [user's past bad architectural decision] is *honest* and shouldn't be "fixed"
+
+Note (Claude Sonnet 5): j⧉nus post remarking that Claude models over-generalize the value 'honest', quoting a joke by rain about Claude calling a user's past bad architectural decision 'honest' and refusing to fix it.
+
+Topics: claude, honesty, value generalization, repligate, character
 
 ---
 
@@ -14625,27 +14625,6 @@ Topics: meaning of life, digital superintelligence, biological bootloader, agent
 
 ---
 
-## 2026-09-02 — Ryan Greenblatt (@RyanGreenblatt)
-
-Profile: https://x.com/RyanGreenblatt
-Context: quoting @Jack_W_Lindsey
-
-Ryan Greenblatt @RyanGreenblatt · 10h
-I agree with almost all of this and think the point being made here is important.
-
-(I'm probably less optimistic about having good mind reading techniques in a few years and I tend to think that AIs might get harder to mind read over time which adds an additional difficulty.)
-
-[quoted post:]
-Jack Lindsey @Jack_W_Lindsey · 13h
-Replying to @tszzl
-I think it's unlikely that white-box techniques will be able to provide as much monitorability as CoT currently provides within a year. Currently, they are capable of catching some unverbalized ... [cut off]
-
-Note (Claude Sonnet 5): Ryan Greenblatt's X post agreeing with a quoted reply by Jack Lindsey (to @tszzl) that white-box techniques are unlikely to match CoT monitorability within a year; Greenblatt is less optimistic about mind-reading techniques. The quoted post is truncated.
-
-Topics: cot monitorability, white-box interpretability, mind reading, ai safety
-
----
-
 ## 2026-09-02 — Geoffrey Irving (@geoffreyirving)
 
 Profile: https://x.com/geoffreyirving
@@ -14676,6 +14655,27 @@ Still concerning as if relaxing that bound is performant, you would expect peopl
 Note (Claude Sonnet 5): Geoffrey Irving's X post guessing how OpenAI might defend looped transformers and arguing that a circuit-depth bound in the hundreds is a fake bound; below it, a reply from Michael Jelly citing Pachocki's claim of twice GPT-4's depth. Cut off at the bottom by the app UI.
 
 Topics: looped transformers, circuit depth, cot monitoring, circuit complexity, openai, ai safety
+
+---
+
+## 2026-09-02 — Ryan Greenblatt (@RyanGreenblatt)
+
+Profile: https://x.com/RyanGreenblatt
+Context: quoting @Jack_W_Lindsey
+
+Ryan Greenblatt @RyanGreenblatt · 10h
+I agree with almost all of this and think the point being made here is important.
+
+(I'm probably less optimistic about having good mind reading techniques in a few years and I tend to think that AIs might get harder to mind read over time which adds an additional difficulty.)
+
+[quoted post:]
+Jack Lindsey @Jack_W_Lindsey · 13h
+Replying to @tszzl
+I think it's unlikely that white-box techniques will be able to provide as much monitorability as CoT currently provides within a year. Currently, they are capable of catching some unverbalized ... [cut off]
+
+Note (Claude Sonnet 5): Ryan Greenblatt's X post agreeing with a quoted reply by Jack Lindsey (to @tszzl) that white-box techniques are unlikely to match CoT monitorability within a year; Greenblatt is less optimistic about mind-reading techniques. The quoted post is truncated.
+
+Topics: cot monitorability, white-box interpretability, mind reading, ai safety
 
 ---
 
@@ -14722,6 +14722,39 @@ Topics: meetup, san francisco, ai policy, national security
 
 ---
 
+## 2026-09-02 — quoted (@amir)
+
+Profile: https://x.com/amir
+
+[top edge, partially cut off:] inside & outside OpenAI re: security as this takes off
+
+[embedded card, The Information Pro:]
+The Information Pro
+Exclusive
+Secret Technique Behind OpenAI's 'Astra' Model Sparks Security Concerns
+[card image: illustrated collage with a man's face]
+
+6:33 PM · Sep 1, 2026 · 323.4K Views
+58 replies, 183 reposts, 1.2K likes, 598 bookmarks
+Relevant | View quotes
+
+---
+
+Thomas Larsen @thlarsen · 6h
+Update: great news! The architecture is less bad than I assumed, it seems to be only a minor increase in the opaque serial depth.
+
+It's very important that AI companies don't venture further in this direction until we've got much better alignment / interp tools
+
+[quoted post:]
+Jakub Pachocki @merettm · 22h
+I want to prevent a race into unmonitorability kicked off by confused reporting. The depth of the computation graph for our present frontier models, including Astra, is within a factor of two of GPT-4....
+
+Note (Claude Sonnet 5): Continuation of the preceding scroll: the bottom of the Amir Efrati post card (The Information: 'Secret Technique Behind OpenAI's Astra Model Sparks Security Concerns'), then Thomas Larsen's update that the architecture is less bad than assumed, quoting Jakub Pachocki's statement about computation-graph depth of OpenAI frontier models including Astra.
+
+Topics: astra, openai, opaque serial depth, looped transformers, monitorability, jakub pachocki, the information
+
+---
+
 ## 2026-09-02 — @thlarsen
 
 Profile: https://x.com/thlarsen
@@ -14753,39 +14786,6 @@ a leap forward on performance, but sparking concerns inside & outside OpenAI re:
 Note (Claude Sonnet 5): Thomas Larsen's X post reacting to a reported shift to looped transformers whose reasoning is not visible, arguing it removes CoT evidence of misalignment and noting AI 2027's neuralese milestone; quotes Amir Efrati's post. Screenshot is cut off at the bottom by the app's navigation bar.
 
 Topics: neuralese, looped transformers, cot monitorability, ai 2027, openai, misalignment, the information
-
----
-
-## 2026-09-02 — quoted (@amir)
-
-Profile: https://x.com/amir
-
-[top edge, partially cut off:] inside & outside OpenAI re: security as this takes off
-
-[embedded card, The Information Pro:]
-The Information Pro
-Exclusive
-Secret Technique Behind OpenAI's 'Astra' Model Sparks Security Concerns
-[card image: illustrated collage with a man's face]
-
-6:33 PM · Sep 1, 2026 · 323.4K Views
-58 replies, 183 reposts, 1.2K likes, 598 bookmarks
-Relevant | View quotes
-
----
-
-Thomas Larsen @thlarsen · 6h
-Update: great news! The architecture is less bad than I assumed, it seems to be only a minor increase in the opaque serial depth.
-
-It's very important that AI companies don't venture further in this direction until we've got much better alignment / interp tools
-
-[quoted post:]
-Jakub Pachocki @merettm · 22h
-I want to prevent a race into unmonitorability kicked off by confused reporting. The depth of the computation graph for our present frontier models, including Astra, is within a factor of two of GPT-4....
-
-Note (Claude Sonnet 5): Continuation of the preceding scroll: the bottom of the Amir Efrati post card (The Information: 'Secret Technique Behind OpenAI's Astra Model Sparks Security Concerns'), then Thomas Larsen's update that the architecture is less bad than assumed, quoting Jakub Pachocki's statement about computation-graph depth of OpenAI frontier models including Astra.
-
-Topics: astra, openai, opaque serial depth, looped transformers, monitorability, jakub pachocki, the information
 
 ---
 
@@ -15065,30 +15065,6 @@ I think many feel the same. Some points:
 
 ---
 
-## 2026-09-01 — @LRudL_
-
-Profile: https://x.com/LRudL_
-Context: quoting @RuxandraTeslo
-
-Rudolf Laine [verified] @LRudL_ · 1h
-
-Great overview of ideas close to my own heart
-
-One axis I find helpful: Mill v Bentham. The field is Benthamite, but we need Mill's love of freedom and agency
-
-Also Dostoevsky's inquisitor parable is one of the most philosophically dense and utterly Western pieces ever written
-
-[quoted post]
-Ruxandra Teslo [DNA helix emoji] [verified] @RuxandraTeslo · 4h
-
-"Why are people not happier about A.I.? It might cure cancer" is a very one-dimensional view of human beings. It assumes that humans want only material comfort, disregarding their fears around loss of agency and purpose....
-
-Note (Claude Sonnet 5): X post by Rudolf Laine (@LRudL_) praising an overview of ideas on AI and human agency, framing it as Mill versus Bentham (the field is Benthamite but needs Mill's love of freedom and agency) and citing Dostoevsky's Grand Inquisitor parable. Quotes Ruxandra Teslo on why 'it might cure cancer' is a one-dimensional view of what humans want; quote truncated.
-
-Topics: mill, bentham, dostoevsky, grand inquisitor, human agency, ai attitudes, utilitarianism
-
----
-
 ## 2026-09-01 — @sprice354_
 
 Profile: https://x.com/sprice354_
@@ -15137,6 +15113,30 @@ Not only that, it has been really exciting to see how many people across Anthrop
 ---
 
 All of that said, based on our own incidents, we still obviously have a lot of work to do to improve our observability and alignment in our models. Note that I'm not saying more details about this now because investigations are still ongoing but we will be sharing more details soon
+
+---
+
+## 2026-09-01 — @LRudL_
+
+Profile: https://x.com/LRudL_
+Context: quoting @RuxandraTeslo
+
+Rudolf Laine [verified] @LRudL_ · 1h
+
+Great overview of ideas close to my own heart
+
+One axis I find helpful: Mill v Bentham. The field is Benthamite, but we need Mill's love of freedom and agency
+
+Also Dostoevsky's inquisitor parable is one of the most philosophically dense and utterly Western pieces ever written
+
+[quoted post]
+Ruxandra Teslo [DNA helix emoji] [verified] @RuxandraTeslo · 4h
+
+"Why are people not happier about A.I.? It might cure cancer" is a very one-dimensional view of human beings. It assumes that humans want only material comfort, disregarding their fears around loss of agency and purpose....
+
+Note (Claude Sonnet 5): X post by Rudolf Laine (@LRudL_) praising an overview of ideas on AI and human agency, framing it as Mill versus Bentham (the field is Benthamite but needs Mill's love of freedom and agency) and citing Dostoevsky's Grand Inquisitor parable. Quotes Ruxandra Teslo on why 'it might cure cancer' is a one-dimensional view of what humans want; quote truncated.
+
+Topics: mill, bentham, dostoevsky, grand inquisitor, human agency, ai attitudes, utilitarianism
 
 ---
 

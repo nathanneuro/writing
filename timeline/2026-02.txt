@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -153,7 +153,7 @@ Topics: twitter, character training, post-training, alignment, rlhf, constitutio
 
 ---
 
-## 2026-02-26 — Teortaxes, DeepSeek-affiliated commentator (@teortaxesTex)
+## 2026-02-26 — Teortaxes (@teortaxesTex)
 
 Profile: https://x.com/teortaxesTex
 
@@ -3188,9 +3188,9 @@ Topics: twitter, opus, model succession, model individuation, chatbot persona, a
 
 ---
 
-## 2026-02-05 — Seán Ó hÉigeartaigh @S_OhEigearta...
+## 2026-02-05 — Seán Ó hÉigeartaigh, handle truncated (@S_OhEigeartaigh)
 
-Source: Seán Ó hÉigeartaigh @S_OhEigearta...
+Profile: https://x.com/S_OhEigeartaigh
 
 Seán Ó hÉigeartaigh... @S_OhEigearta... · 7h
 I don't expect Opus 4.6 to be dangerous.

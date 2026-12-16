@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -160,7 +160,7 @@ Topics: information hazards, ai risk, nick bostrom, biosecurity, dual-use resear
 
 ---
 
-## 2026-04-28 — Teortaxes, DeepSeek-affiliated commentator (@teortaxesTex)
+## 2026-04-28 — Teortaxes (@teortaxesTex)
 
 Profile: https://x.com/teortaxesTex
 Context: reposted by Shannon Sands

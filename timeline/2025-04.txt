@@ -35,7 +35,7 @@ HOW TO READ THIS FILE
 - Posts belong to the people who wrote them. Attribute quotes to the named author,
   not to Nathan and not to this site.
 
-4,430 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
+4,929 captures, most recent first. Browse at https://www.nathanhelmburger.fyi/timeline
 
 ---
 
@@ -1606,7 +1606,7 @@ Topics: recursive-self-improvement, singularity, x-risk, ai-safety, twitter, tak
 
 ---
 
-## 2025-04-07 — Kat • the Poet Engineer (@poetengineer__)
+## 2025-04-07 — handle truncated; display name Kat the Poet En... (@poetengineer__)
 
 Profile: https://x.com/poetengineer__
 
