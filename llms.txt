@@ -35,7 +35,8 @@
 
 ## Reading timeline by month
 
-- [2026-11](https://nathanneuro.github.io/writing/timeline/2026-11.txt): 167 captures
+- [2026-12](https://nathanneuro.github.io/writing/timeline/2026-12.txt): 100 captures
+- [2026-11](https://nathanneuro.github.io/writing/timeline/2026-11.txt): 215 captures
 - [2026-10](https://nathanneuro.github.io/writing/timeline/2026-10.txt): 418 captures
 - [2026-09](https://nathanneuro.github.io/writing/timeline/2026-09.txt): 532 captures
 - [2026-08](https://nathanneuro.github.io/writing/timeline/2026-08.txt): 1284 captures
